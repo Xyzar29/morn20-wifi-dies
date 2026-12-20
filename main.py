@@ -3,7 +3,7 @@ import os
 LINE = (
     "If the Wi-Fi dies, my backup plan is chucking paper-plane complaints "
     "at the window, addressed to the moon: the only glowing circle still "
-    "showing up for work."
+    "showing up for work, unlike the router."
 )
 
 
