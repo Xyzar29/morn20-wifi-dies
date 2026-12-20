@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "My backup plan is to write stern complaint letters to the moon, "
-    "the only glowing circle still showing up for work, then deliver "
-    "them by throwing paper planes at the window."
+    "If the Wi-Fi dies, my backup plan is chucking paper-plane complaints "
+    "at the window, addressed to the moon: the only glowing circle still "
+    "showing up for work."
 )
 
 
